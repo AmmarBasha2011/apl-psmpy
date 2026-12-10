@@ -3,7 +3,7 @@
  "package": "psmpy",
  "version": "1.0.0",
  "title": "مكتبة psmpy للغة APL",
- "description": "مكتبة psmpy للغة APL. كلمات عربية للغة APL تلف حزمة psmpy.",
+ "description": "مطابقة درجات النزعة بأسماء عربية: الأشجار والمخططات والتحليل.",
  "entry": "psmpy_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
